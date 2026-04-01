@@ -1,0 +1,27 @@
+body{
+margin:0;
+background:black;
+color:white;
+font-family:Comic Sans MS, cursive;
+text-align:center;
+overflow:hidden;
+}
+
+#menu{
+position:absolute;
+top:40%;
+width:100%;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:10px;
+background:orange;
+color:black;
+}
+
+canvas{
+display:block;
+}
